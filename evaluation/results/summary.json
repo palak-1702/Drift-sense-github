@@ -1,0 +1,12 @@
+{
+  "n_test_cases": 30,
+  "tolerance_px": 15.0,
+  "pct_within_tolerance": 96.7,
+  "mean_error_px": 9.17,
+  "median_error_px": 0.41,
+  "max_error_px": 261.61,
+  "mean_runtime_s": 0.2074,
+  "median_runtime_s": 0.2043,
+  "max_runtime_s": 0.273,
+  "single_pair_runtime_s_first_case": 0.247
+}
